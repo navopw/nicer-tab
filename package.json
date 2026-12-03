@@ -30,27 +30,27 @@
 		"*.{js,jsx,ts,tsx,json,css,md,html}": "prettier --write"
 	},
 	"dependencies": {
-		"@dnd-kit/collision": "^0.5.1",
-		"@dnd-kit/helpers": "^0.5.1",
-		"@dnd-kit/react": "^0.5.1",
-		"lucide-react": "^1.65.0",
+		"@dnd-kit/collision": "^0.5.3",
+		"@dnd-kit/helpers": "^0.5.3",
+		"@dnd-kit/react": "^0.5.3",
+		"lucide-react": "^1.84.0",
 		"react": "^19.3.1",
-		"react-colorful": "^5.8.1",
+		"react-colorful": "^5.8.2",
 		"react-dom": "^19.3.1",
-		"zustand": "^5.0.16"
+		"zustand": "^5.1.0"
 	},
 	"devDependencies": {
-		"@tailwindcss/vite": "^4.3.3",
-		"@types/chrome": "^0.3.7",
-		"@types/react": "^19.3.0",
+		"@tailwindcss/vite": "^4.3.5",
+		"@types/chrome": "^0.3.9",
+		"@types/react": "^19.3.3",
 		"@types/react-dom": "^19.3.0",
 		"@wxt-dev/module-react": "^1.2.2",
 		"husky": "^9.1.7",
-		"lint-staged": "^17.6.0",
-		"prettier": "^3.9.10",
+		"lint-staged": "^17.6.3",
+		"prettier": "^3.10.1",
 		"tailwindcss": "^4.3.3",
 		"typescript": "^7.0.2",
-		"vitest": "^5.0.5",
+		"vitest": "^5.1.2",
 		"wxt": "^0.21.5"
 	},
 	"engines": {
