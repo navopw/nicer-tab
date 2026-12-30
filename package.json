@@ -33,11 +33,11 @@
 		"@dnd-kit/collision": "^0.5.4",
 		"@dnd-kit/helpers": "^0.5.4",
 		"@dnd-kit/react": "^0.5.4",
-		"lucide-react": "^1.94.0",
+		"lucide-react": "^1.96.0",
 		"react": "^19.3.1",
 		"react-colorful": "^5.9.0",
 		"react-dom": "^19.3.1",
-		"zustand": "^5.1.0"
+		"zustand": "^5.1.1"
 	},
 	"devDependencies": {
 		"@tailwindcss/vite": "^4.3.5",
